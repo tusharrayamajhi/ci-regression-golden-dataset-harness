@@ -1,6 +1,7 @@
 # CI/CD Automated Regression & Golden-Dataset Harness
 
 > Role: AI Evaluation, Infrastructure & Reliability Engineer · Project 1
+> Build order: 4 of 40 · Status: not started
 
 ## Goal
 Build a LangSmith evaluation suite with 100+ edge-case prompts, custom deterministic assertions (JSON schema, tool-call order), and LLM-as-a-Judge scorers that fail GitHub Actions PRs on quality drops.
